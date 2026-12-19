@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b0d11">
+<title>玩 Android · WanAndroid</title>
+<meta name="description" content="阅读 Android 开发文章与技术周刊，探索开源项目、知识体系和实用工具。">
+<link rel="icon" href="./assets/mark.svg">
+<link rel="preload" as="image" href="./assets/orbit.webp">
+<link rel="stylesheet" href="styles.css">
+<script defer src="icons.js"></script>
+<script defer src="snapshot.js"></script>
+<script defer src="editors.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<header><div class="wrap bar">
+<a href="#home" class="brand" aria-label="WanAndroid 首页"><img src="assets/mark.svg" alt="" width="37" height="36">Wan<span>Android</span></a>
+<nav id="primary" aria-label="主导航"></nav>
+<div class="actions">
+<button class="icon mini-search" aria-label="搜索文章" data-do="search" data-icon="Search"></button>
+<button class="icon" id="theme" data-do="theme" aria-label="切换主题"></button>
+<i></i><a class="saved" href="#saved" aria-label="我的收藏"><span data-icon="Bookmark"></span><b>我的收藏</b></a>
+<button class="icon menu" aria-label="展开导航" data-do="menu" aria-expanded="false" data-icon="Menu"></button>
+</div>
+</div></header>
+<main>
+<section class="hero">
+<div class="space"></div>
+<div class="wrap lead">
+<div class="eyebrow"><em></em> ANDROID DEVELOPER COMMUNITY</div>
+<h1>探索 <span>Android</span> 宇宙</h1>
+<p>精选技术文章、开源项目与实用工具，和开发者一起成长。</p>
+<div id="hero-search"></div>
+<div class="keywords" id="keywords"></div>
+</div>
+</section>
+<div class="wrap content">
+<section class="stream" aria-label="内容列表">
+<div id="intro"></div>
+<div id="toolbar"></div>
+<div id="results" aria-busy="false"></div>
+<div id="more"></div>
+</section>
+<aside id="rail"></aside>
+</div>
+</main>
+<footer class="wrap"><span>WanAndroid</span><a href="https://www.wanandroid.com/blog/show/2" target="_blank" rel="noopener noreferrer">玩 Android 开放 API</a><button data-do="top">返回顶部</button></footer>
+<dialog id="palette" aria-label="搜索文章"><div class="dialog-bar"><strong>搜索文章</strong><button data-do="close" data-icon="X" aria-label="关闭" class="icon"></button></div><div id="modal-search"></div><div id="suggestions"></div></dialog>
+<div id="toast" role="status"></div>
+</body>
+</html>
